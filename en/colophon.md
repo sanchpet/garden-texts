@@ -38,6 +38,8 @@ The dark theme imitates graphite, the light one paper. Instead of straight lines
 
 I borrowed the ideas of a custom cursor and of the contents as dashes in the margin from [Aaron Pham](https://aarnphm.xyz).
 
+The hand cursor over the library is traced from [Tabler Icons](https://tabler.io/icons).
+
 The tech radar is inspired by the [Technology Radar](https://www.thoughtworks.com/radar) by Thoughtworks.
 
 # Inspiration

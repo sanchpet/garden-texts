@@ -5,6 +5,7 @@ domain: thinking
 revised: 2026-04-01
 revision: 1
 draft: true
+translation: machine
 ---
 So far I know and understand two causes of unhappiness.
 

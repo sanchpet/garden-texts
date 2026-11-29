@@ -6,6 +6,7 @@ author: Richard Thaler
 category: economics
 plan: leisure
 description: "How behavioural economics came to be — the story of its quarrel with the rational-agent model, told by one of its founders."
+translation: machine
 ---
 
 ## Brief takeaways

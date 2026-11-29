@@ -12,6 +12,7 @@ tags:
   - development
 description: What thinking is and why learn to think
 cover: "[[thompson-big-sur.jpg]]"
+translation: machine
 ---
 
 On one of my autumn walks, full of inner monologues about who I am and where I am going, I managed to put into words, quite concisely, the occupation I had given most of my free time to over the past year: developing my thinking. I realised that "learning to think" is an incredibly important thing, one of those big things a life can be devoted to.

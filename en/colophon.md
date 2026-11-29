@@ -3,6 +3,7 @@ title: Colophon
 aliases:
   - Colophon
 description: "In book publishing, a colophon holds the imprint details and the publisher's emblem. It's also a fancy, compact word for “what this site is made of”."
+translation: machine
 ---
 In its current form the site is meant as an engineer's workbook with printed text (a compromise for readability) and handwritten notes in the margins. On the whole I try to lay everything out here like in a big garage, giving each section some physicality: a bookcase with [[50-garden/en/library/index|books]], a [tech radar](/en/engineering/radar/), a [race calendar](/en/sport/races).
 

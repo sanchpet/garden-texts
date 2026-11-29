@@ -34,8 +34,6 @@ description: В книгоиздании колофон содержит вып�
 
 Идеи кастомного курсора и оглавления черточками на полях подсмотрел у [Аарона Фама](https://aarnphm.xyz).
 
-Руку курсора над библиотекой я обвёл с иконок [Tabler Icons](https://tabler.io/icons).
-
 Технический радар вдохновлён [Technology Radar](https://www.thoughtworks.com/radar) от Thoughtworks.
 
 # Вдохновение

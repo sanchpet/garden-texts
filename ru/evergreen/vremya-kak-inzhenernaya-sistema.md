@@ -16,6 +16,9 @@ timeEntries:
   - startTime: 2026-11-30T11:35:20.847Z
     description: Work session
     endTime: 2026-11-30T16:20:20.831+04:00
+  - startTime: 2026-11-30T13:05:00.000+04:00
+    description: Work session (added by hand, 2.5 h)
+    endTime: 2026-11-30T15:35:00.000+04:00
 dateModified: 2026-11-30T16:20:21.017+04:00
 cover: "[[vremya-kak-inzhenernaya-sistema-20261130162012.png]]"
 published: 2026-11-30
